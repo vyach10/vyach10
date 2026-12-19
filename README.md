@@ -1,4 +1,3 @@
 - 👋 Hi, I’m Viacheslav
-- 👀 I’m interested in Python and Data Analytics
-- 🌱 I’m currently learning Data Engineering
+— 📊 System Analyst / Technical Product Manager
 - 📫 Tg: t.me/vstpn
